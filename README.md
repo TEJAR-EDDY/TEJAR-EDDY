@@ -95,7 +95,7 @@ Complete AXI4 master-slave communication supporting burst transactions and multi
 - Separate read/write channels
 - **90+ functional coverage**
 
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAREDDY/VLSI_MAJOR_PROJECTS/tree/main/ONCHIP_AMBA_PROTOCOLS/AXI)
+[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAR-EDDY/VLSI_MAJOR_PROJECTS/tree/main/ONCHIP_AMBA_PROTOCOLS/AXI)
 
 </td>
 </tr>
@@ -113,7 +113,7 @@ High-speed AHB to low-power APB bridge with protocol conversion and address mapp
 - Wait state generation
 - Extensive simulation scenarios
 
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAREDDY/VLSI_MAJOR_PROJECTS/tree/main/ONCHIP_AMBA_PROTOCOLS/AHB_APB_BRIDGE)
+[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAR-EDDY/VLSI_MAJOR_PROJECTS/tree/main/ONCHIP_AMBA_PROTOCOLS/AHB_APB_BRIDGE)
 
 </td>
 <td width="50%" valign="top">
@@ -129,7 +129,7 @@ Robust I2C implementation with multi-master arbitration and comprehensive error 
 - 7-bit/10-bit addressing
 - ACK/NACK & collision detection
 
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAREDDY/VLSI_MAJOR_PROJECTS/tree/main/PERIPHERAL_PROTOCOLS/I2C)
+[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAR-EDDY/VLSI_MAJOR_PROJECTS/tree/main/PERIPHERAL_PROTOCOLS/I2C)
 
 </td>
 </tr>
@@ -147,7 +147,7 @@ Dual-clock FIFO buffer with Gray code counters preventing metastability issues.
 - Configurable depth & data width
 - Comprehensive corner case testing
 
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAREDDY/VLSI_MINI_PROJECTS_FE/tree/main/synchronous_asynchronous_fifo)
+[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAR-EDDY/VLSI_MINI_PROJECTS_FE/tree/main/synchronous_asynchronous_fifo)
 
 </td>
 <td width="50%" valign="top">
