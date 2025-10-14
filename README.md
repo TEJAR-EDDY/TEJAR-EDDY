@@ -11,7 +11,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-TEJAR--EDDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TEJAR-EDDY)
 [![Location](https://img.shields.io/badge/Location-Kadapa%2C%20AP%2C%20India-00C853?style=for-the-badge&logo=google-maps&logoColor=white)](https://maps.google.com)
 
-🟢 **OPEN TO WORK** | [![Email](https://img.shields.io/badge/Send_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moramraviteja@gmail.com)
+🟢 **OPEN TO WORK** | 
+[![Email](https://img.shields.io/badge/Send_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moramraviteja@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=TEJAR-EDDY&color=00D9FF&style=for-the-badge&label=Profile+Views)
 
