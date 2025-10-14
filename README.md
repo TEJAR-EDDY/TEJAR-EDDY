@@ -229,6 +229,10 @@ I'm always open to discussing VLSI design, collaborating on projects, or explori
 **📍 Location:** Kadapa, Andhra Pradesh, India
 
 ---
+📄 Download My Resume
+https://img.shields.io/badge/Download_My_Resume-FFD700?style=for-the-badge&logo=adobeacrobatreader&logoColor=black
+
+</div>
 
 ### 💡 *"Designing the silicon that powers tomorrow's innovations"*
 
