@@ -95,7 +95,7 @@ Complete AXI4 master-slave communication supporting burst transactions and multi
 - Separate read/write channels
 - **90+ functional coverage**
 
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAR-EDDY/VLSI_MAJOR_PROJECTS/tree/main/ONCHIP_AMBA_PROTOCOLS/AXI)
+[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAREDDY/VLSI_MAJOR_PROJECTS/tree/main/ONCHIP_AMBA_PROTOCOLS/AXI)
 
 </td>
 </tr>
@@ -113,7 +113,7 @@ High-speed AHB to low-power APB bridge with protocol conversion and address mapp
 - Wait state generation
 - Extensive simulation scenarios
 
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAR-EDDY/VLSI_MAJOR_PROJECTS/tree/main/ONCHIP_AMBA_PROTOCOLS/AHB_APB_BRIDGE)
+[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAREDDY/VLSI_MAJOR_PROJECTS/tree/main/ONCHIP_AMBA_PROTOCOLS/AHB_APB_BRIDGE)
 
 </td>
 <td width="50%" valign="top">
@@ -129,7 +129,7 @@ Robust I2C implementation with multi-master arbitration and comprehensive error 
 - 7-bit/10-bit addressing
 - ACK/NACK & collision detection
 
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAR-EDDY/VLSI_MAJOR_PROJECTS/tree/main/PERIPHERAL_PROTOCOLS/I2C)
+[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAREDDY/VLSI_MAJOR_PROJECTS/tree/main/PERIPHERAL_PROTOCOLS/I2C)
 
 </td>
 </tr>
@@ -147,7 +147,7 @@ Dual-clock FIFO buffer with Gray code counters preventing metastability issues.
 - Configurable depth & data width
 - Comprehensive corner case testing
 
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAR-EDDY/VLSI_MINI_PROJECTS_FE/tree/main/synchronous_asynchronous_fifo)
+[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/TEJAREDDY/VLSI_MINI_PROJECTS_FE/tree/main/synchronous_asynchronous_fifo)
 
 </td>
 <td width="50%" valign="top">
@@ -224,6 +224,7 @@ I'm always open to discussing VLSI design, collaborating on projects, or explori
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ravitejamoram)
 [![Email](https://img.shields.io/badge/Send_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moramraviteja@gmail.com)
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TEJAR-EDDY)
+[![Resume](https://img.shields.io/badge/Download_Resume-FFD700?style=for-the-badge&logo=googledrive&logoColor=black)](https://drive.google.com/file/d/1NrKV-7N2UNLdFEl4P0x1udNpp_l1J_r1/view?usp=sharing)
 
 **📱 Phone:** +91 9390387994  
 **📍 Location:** Kadapa, Andhra Pradesh, India
