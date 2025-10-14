@@ -234,9 +234,6 @@ I'm always open to discussing VLSI design, collaborating on projects, or explori
 [![Email](https://img.shields.io/badge/Send_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moramraviteja@gmail.com)
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TEJAR-EDDY)
 
-[![Email](https://img.shields.io/badge/Send_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moramraviteja@gmail.com)  
-**📍 Location:** Kadapa, Andhra Pradesh, India
-
 ---
 
 </div>
