@@ -215,6 +215,13 @@ I'm actively seeking **Full-Time or Internship opportunities** where I can contr
 
 ---
 
+## 📄 Download My Resume
+[![📄 Download Resume](https://img.shields.io/badge/Download-Resume-gold?style=for-the-badge&logo=google-drive)](https://drive.google.com/file/d/1NrKV-7N2UNLdFEl4P0x1udNpp_l1J_r1/view?usp=sharing)
+
+---
+
+---
+
 ## 📫 Let's Connect!
 
 <div align="center">
@@ -229,8 +236,6 @@ I'm always open to discussing VLSI design, collaborating on projects, or explori
 **📍 Location:** Kadapa, Andhra Pradesh, India
 
 ---
-📄 Download My Resume
-https://img.shields.io/badge/Download_My_Resume-FFD700?style=for-the-badge&logo=adobeacrobatreader&logoColor=black
 
 </div>
 
