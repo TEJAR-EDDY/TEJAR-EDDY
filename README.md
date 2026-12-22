@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Moram Raviteja Reddy, ASIC Physical Design Engineer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1A24,100:2c5364&height=200&section=header&text=Moram%20Raviteja%20Reddy&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=twinkling" alt="Moram Raviteja Reddy" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=2AA198&center=true&vCenter=true&width=600&lines=ASIC+Physical+Design+Engineer;RTL+to+GDSII+on+14nm+and+28nm;Floorplan+%7C+CTS+%7C+Routing+%7C+STA" alt="ASIC Physical Design Engineer, RTL to GDSII on 14nm and 28nm"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/ravitejamoram)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moramraviteja@gmail.com)
@@ -22,7 +24,14 @@ I am an **ASIC Physical Design Engineer** with hands-on training in block-level 
 
 ## 🔄 Design Flow
 
-<img src="assets/flow.svg" alt="Design flow from RTL to GDSII" width="100%"/>
+```mermaid
+flowchart LR
+    A([RTL]) --> B[Synthesis] --> C[Floorplan] --> D[Power Plan]
+    D --> E[Placement] --> F[CTS] --> G[Routing]
+    G --> H[RC Extraction] --> I[STA and ECO] --> J([GDSII])
+    classDef n fill:#1D3D50,stroke:#E8A15A,color:#fff
+    class A,B,C,D,E,F,G,H,I,J n
+```
 
 ---
 
