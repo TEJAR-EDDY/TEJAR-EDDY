@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Moram%20Raviteja%20Reddy&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=ASIC%20Physical%20Design%20Engineer%20%7C%20RTL%20to%20GDSII&descSize=18&descAlignY=58" alt="Moram Raviteja Reddy, ASIC Physical Design Engineer" width="100%"/>
+<img src="assets/banner.svg" alt="Moram Raviteja Reddy, ASIC Physical Design Engineer" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/ravitejamoram)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moramraviteja@gmail.com)
@@ -16,19 +16,13 @@ I am an **ASIC Physical Design Engineer** with hands-on training in block-level 
 
 - 🧩 Worked on single-clock and multi-clock blocks, including macro-intensive designs
 - ⏱️ Focused on **STA, timing closure, MMMC, ECO** and **DRV/SI debugging**
-- 🎓 M.Tech in VLSI System Design, CGPA **8.87/10**
 - 🎯 Seeking opportunities in **Physical Design** and **STA**
 
 ---
 
 ## 🔄 Design Flow
 
-```mermaid
-flowchart LR
-    A[RTL] --> B[Synthesis] --> C[Floorplan] --> D[Power Plan]
-    D --> E[Placement] --> F[CTS] --> G[Routing]
-    G --> H[RC Extraction] --> I[STA and ECO] --> J[GDSII]
-```
+<img src="assets/flow.svg" alt="Design flow from RTL to GDSII" width="100%"/>
 
 ---
 
@@ -127,13 +121,6 @@ flowchart LR
 - Analyzed reports and applied placement, buffering and optimization techniques
 
 ---
-
-## 🎓 Education
-
-| Qualification | Institution | Years | CGPA |
-|:--|:--|:--:|:--:|
-| M.Tech, VLSI System Design | JNTU Anantapur | 2023 to 2025 | 8.87 |
-| B.Tech, ECE | Annamacharya Institute of Technology and Sciences, Rajampet | 2019 to 2023 | 8.86 |
 
 ## 📜 Certifications
 
